@@ -97,16 +97,17 @@ entran en el resumen anterior.
 | Informe clasifica `CUMPLIDO`, `PARCIAL` y `NO APLICA` sin exageraciones | CUMPLIDO | este archivo: 1 PARCIAL y 1 NO APLICA declarados, no maquillados |
 | Guion demuestra centro, conciliación, revisión, factura, pedido, trazabilidad y cierre en ≤3 min | CUMPLIDO | `GUION_DEMO_3_MIN.md`, siete tramos cronometrados que suman 3:00 |
 | La prueba en vivo ocurre antes de 2:45 y usa un dato nuevo | CUMPLIDO | Tramo 1:40–2:20 con `live_bank.csv`/`live_ledger.csv`; `LIVE-B-001`/`LIVE-L-001` (referencia `LIVE-001`, `438500.00` COP) no existen en el escenario base. Verificado por `test_trazabilidad_vivo.PruebaImportacionEnVivo` (8) |
-| Carpeta, README y video pueden abrirse como lector en incógnito | **PARCIAL** | La carpeta y el README son autocontenidos: sin dependencias externas, sin credenciales y sin enlaces privados; cualquiera puede ejecutarlos. El **video** no forma parte de esta carpeta y su publicación depende de quien entregue |
+| Carpeta, README y video pueden abrirse como lector en incógnito | **CUMPLIDO** | La carpeta y el README son autocontenidos. El [video de demostración](https://youtu.be/asAGnAIeJLc) está publicado como no listado y se verificó sin iniciar sesión el 3 de agosto de 2026; YouTube expone además sus metadatos anónimos mediante oEmbed |
 | El proceso figura registrado por Smart Ranks | **NO APLICA** | Es un acto de Smart Ranks, no un entregable que esta carpeta pueda producir o verificar |
 | La reflexión es honesta | CUMPLIDO | `README.md` § Reflexión: el desempate por fecha que el oráculo desmintió y la prueba de manipulación que obligó a verificar los enganches, no sólo los hashes |
 
 ## Sobre las etiquetas que no son CUMPLIDO
 
-- **Incógnito (PARCIAL).** La carpeta y el README sí cumplen: se abren y se
-  ejecutan sin credenciales, sin dependencias y sin enlaces privados. El video no
-  es un archivo de esta carpeta; el guion y el ensayo están listos, la grabación
-  corresponde a quien entrega.
+- **Incógnito (CUMPLIDO).** La carpeta y el README se abren y ejecutan sin
+  credenciales ni dependencias externas. El video está publicado como no listado
+  en `https://youtu.be/asAGnAIeJLc`; se comprobó su reproducción en una ventana
+  de incógnito y la disponibilidad anónima de sus metadatos el 3 de agosto de
+  2026.
 
 La única casilla **NO APLICA** es el registro del proceso por Smart Ranks: es un
 acto del organizador, no algo que esta carpeta pueda producir ni verificar.

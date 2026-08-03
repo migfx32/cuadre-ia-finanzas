@@ -274,6 +274,13 @@ aceptación, en [`INFORME_VALIDACION.md`](INFORME_VALIDACION.md).
 
 ## Demostración de tres minutos
 
+[Ver la demostración completa en YouTube](https://youtu.be/asAGnAIeJLc)
+(video oculto accesible mediante enlace).
+
+La grabación muestra una ejecución real de Cuadre con datos sintéticos. La
+narración fue generada mediante inteligencia artificial; la validación DIAN es
+demostrativa y no constituye certificación tributaria.
+
 Guion completo y cronometrado en [`GUION_DEMO_3_MIN.md`](GUION_DEMO_3_MIN.md).
 Recorrido: centro de cierre → mesa de conciliación → factura `INV-004` →
 `SKU-001` y `SKU-008` → **prueba en vivo entre 1:40 y 2:20** (importar
