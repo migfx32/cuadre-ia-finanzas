@@ -1,0 +1,121 @@
+id,account_id,posting_date,value_date,amount,currency,reference,description,transaction_type,counterparty
+B-001,BANCO-001,2026-07-02,2026-07-02,97919.00,COP,EX-001,Recaudo EX-001,credito,Cliente Ficticio 02
+B-002,BANCO-001,2026-07-03,2026-07-03,105838.00,COP,EX-002,Recaudo EX-002,credito,Proveedor Ficticio 03
+B-003,BANCO-001,2026-07-04,2026-07-04,113757.00,COP,EX-003,Recaudo EX-003,credito,Cliente Ficticio 04
+B-004,BANCO-001,2026-07-05,2026-07-05,-121676.00,COP,EX-004,Pago EX-004,debito,Proveedor Ficticio 05
+B-005,BANCO-001,2026-07-06,2026-07-06,129595.00,COP,EX-005,Recaudo EX-005,credito,Cliente Ficticio 06
+B-006,BANCO-001,2026-07-07,2026-07-07,137514.00,COP,EX-006,Recaudo EX-006,credito,Proveedor Ficticio 07
+B-007,BANCO-001,2026-07-08,2026-07-08,145433.00,COP,EX-007,Recaudo EX-007,credito,Cliente Ficticio 08
+B-008,BANCO-001,2026-07-09,2026-07-09,-153352.00,COP,EX-008,Pago EX-008,debito,Proveedor Ficticio 09
+B-009,BANCO-001,2026-07-10,2026-07-10,161271.00,COP,EX-009,Recaudo EX-009,credito,Cliente Ficticio 10
+B-010,BANCO-001,2026-07-11,2026-07-11,169190.00,COP,EX-010,Recaudo EX-010,credito,Proveedor Ficticio 01
+B-011,BANCO-001,2026-07-12,2026-07-12,177109.00,COP,EX-011,Recaudo EX-011,credito,Cliente Ficticio 12
+B-012,BANCO-001,2026-07-13,2026-07-13,-185028.00,COP,EX-012,Pago EX-012,debito,Proveedor Ficticio 03
+B-013,BANCO-001,2026-07-14,2026-07-14,192947.00,COP,EX-013,Recaudo EX-013,credito,Cliente Ficticio 02
+B-014,BANCO-001,2026-07-15,2026-07-15,200866.00,COP,EX-014,Recaudo EX-014,credito,Proveedor Ficticio 05
+B-015,BANCO-001,2026-07-16,2026-07-16,208785.00,COP,EX-015,Recaudo EX-015,credito,Cliente Ficticio 04
+B-016,BANCO-001,2026-07-17,2026-07-17,-216704.00,COP,EX-016,Pago EX-016,debito,Proveedor Ficticio 07
+B-017,BANCO-001,2026-07-18,2026-07-18,224623.00,COP,EX-017,Recaudo EX-017,credito,Cliente Ficticio 06
+B-018,BANCO-001,2026-07-19,2026-07-19,232542.00,COP,EX-018,Recaudo EX-018,credito,Proveedor Ficticio 09
+B-019,BANCO-001,2026-07-20,2026-07-20,240461.00,COP,EX-019,Recaudo EX-019,credito,Cliente Ficticio 08
+B-020,BANCO-001,2026-07-21,2026-07-21,-248380.00,COP,EX-020,Pago EX-020,debito,Proveedor Ficticio 01
+B-021,BANCO-001,2026-07-22,2026-07-22,256299.00,COP,EX-021,Recaudo EX-021,credito,Cliente Ficticio 10
+B-022,BANCO-001,2026-07-23,2026-07-23,264218.00,COP,EX-022,Recaudo EX-022,credito,Proveedor Ficticio 03
+B-023,BANCO-001,2026-07-24,2026-07-24,272137.00,COP,EX-023,Recaudo EX-023,credito,Cliente Ficticio 12
+B-024,BANCO-001,2026-07-25,2026-07-25,-280056.00,COP,EX-024,Pago EX-024,debito,Proveedor Ficticio 05
+B-025,BANCO-001,2026-07-26,2026-07-26,287975.00,COP,EX-025,Recaudo EX-025,credito,Cliente Ficticio 02
+B-026,BANCO-001,2026-07-27,2026-07-27,295894.00,COP,EX-026,Recaudo EX-026,credito,Proveedor Ficticio 07
+B-027,BANCO-001,2026-07-01,2026-07-01,303813.00,COP,EX-027,Recaudo EX-027,credito,Cliente Ficticio 04
+B-028,BANCO-001,2026-07-02,2026-07-02,-311732.00,COP,EX-028,Pago EX-028,debito,Proveedor Ficticio 09
+B-029,BANCO-001,2026-07-03,2026-07-03,319651.00,COP,EX-029,Recaudo EX-029,credito,Cliente Ficticio 06
+B-030,BANCO-001,2026-07-04,2026-07-04,327570.00,COP,EX-030,Recaudo EX-030,credito,Proveedor Ficticio 01
+B-031,BANCO-001,2026-07-05,2026-07-05,335489.00,COP,EX-031,Recaudo EX-031,credito,Cliente Ficticio 08
+B-032,BANCO-001,2026-07-06,2026-07-06,-343408.00,COP,EX-032,Pago EX-032,debito,Proveedor Ficticio 03
+B-033,BANCO-001,2026-07-07,2026-07-07,351327.00,COP,EX-033,Recaudo EX-033,credito,Cliente Ficticio 10
+B-034,BANCO-001,2026-07-08,2026-07-08,359246.00,COP,EX-034,Recaudo EX-034,credito,Proveedor Ficticio 05
+B-035,BANCO-001,2026-07-09,2026-07-09,367165.00,COP,EX-035,Recaudo EX-035,credito,Cliente Ficticio 12
+B-036,BANCO-001,2026-07-10,2026-07-10,-375084.00,COP,EX-036,Pago EX-036,debito,Proveedor Ficticio 07
+B-037,BANCO-001,2026-07-11,2026-07-11,383003.00,COP,EX-037,Recaudo EX-037,credito,Cliente Ficticio 02
+B-038,BANCO-001,2026-07-12,2026-07-12,390922.00,COP,EX-038,Recaudo EX-038,credito,Proveedor Ficticio 09
+B-039,BANCO-001,2026-07-13,2026-07-13,398841.00,COP,EX-039,Recaudo EX-039,credito,Cliente Ficticio 04
+B-040,BANCO-001,2026-07-14,2026-07-14,-406760.00,COP,EX-040,Pago EX-040,debito,Proveedor Ficticio 01
+B-041,BANCO-001,2026-07-15,2026-07-15,414679.00,COP,EX-041,Recaudo EX-041,credito,Cliente Ficticio 06
+B-042,BANCO-001,2026-07-16,2026-07-16,422598.00,COP,EX-042,Recaudo EX-042,credito,Proveedor Ficticio 03
+B-043,BANCO-001,2026-07-17,2026-07-17,430517.00,COP,EX-043,Recaudo EX-043,credito,Cliente Ficticio 08
+B-044,BANCO-001,2026-07-18,2026-07-18,-438436.00,COP,EX-044,Pago EX-044,debito,Proveedor Ficticio 05
+B-045,BANCO-001,2026-07-19,2026-07-19,446355.00,COP,EX-045,Recaudo EX-045,credito,Cliente Ficticio 10
+B-046,BANCO-001,2026-07-20,2026-07-20,454274.00,COP,EX-046,Recaudo EX-046,credito,Proveedor Ficticio 07
+B-047,BANCO-001,2026-07-21,2026-07-21,462193.00,COP,EX-047,Recaudo EX-047,credito,Cliente Ficticio 12
+B-048,BANCO-001,2026-07-22,2026-07-22,-470112.00,COP,EX-048,Pago EX-048,debito,Proveedor Ficticio 09
+B-049,BANCO-001,2026-07-23,2026-07-23,478031.00,COP,EX-049,Recaudo EX-049,credito,Cliente Ficticio 02
+B-050,BANCO-001,2026-07-24,2026-07-24,485950.00,COP,EX-050,Recaudo EX-050,credito,Proveedor Ficticio 01
+B-051,BANCO-001,2026-07-25,2026-07-25,493869.00,COP,EX-051,Recaudo EX-051,credito,Cliente Ficticio 04
+B-052,BANCO-001,2026-07-26,2026-07-26,-501788.00,COP,EX-052,Pago EX-052,debito,Proveedor Ficticio 03
+B-053,BANCO-001,2026-07-27,2026-07-27,509707.00,COP,EX-053,Recaudo EX-053,credito,Cliente Ficticio 06
+B-054,BANCO-001,2026-07-01,2026-07-01,517626.00,COP,EX-054,Recaudo EX-054,credito,Proveedor Ficticio 05
+B-055,BANCO-001,2026-07-02,2026-07-02,525545.00,COP,EX-055,Recaudo EX-055,credito,Cliente Ficticio 08
+B-056,BANCO-001,2026-07-03,2026-07-03,-533464.00,COP,EX-056,Pago EX-056,debito,Proveedor Ficticio 07
+B-057,BANCO-001,2026-07-04,2026-07-04,541383.00,COP,EX-057,Recaudo EX-057,credito,Cliente Ficticio 10
+B-058,BANCO-001,2026-07-05,2026-07-05,549302.00,COP,EX-058,Recaudo EX-058,credito,Proveedor Ficticio 09
+B-059,BANCO-001,2026-07-06,2026-07-06,557221.00,COP,EX-059,Recaudo EX-059,credito,Cliente Ficticio 12
+B-060,BANCO-001,2026-07-07,2026-07-07,-565140.00,COP,EX-060,Pago EX-060,debito,Proveedor Ficticio 01
+B-061,BANCO-001,2026-07-08,2026-07-08,573059.00,COP,EX-061,Recaudo EX-061,credito,Cliente Ficticio 02
+B-062,BANCO-001,2026-07-09,2026-07-09,580978.00,COP,EX-062,Recaudo EX-062,credito,Proveedor Ficticio 03
+B-063,BANCO-001,2026-07-10,2026-07-10,588897.00,COP,EX-063,Recaudo EX-063,credito,Cliente Ficticio 04
+B-064,BANCO-001,2026-07-11,2026-07-11,-596816.00,COP,EX-064,Pago EX-064,debito,Proveedor Ficticio 05
+B-065,BANCO-001,2026-07-12,2026-07-12,604735.00,COP,EX-065,Recaudo EX-065,credito,Cliente Ficticio 06
+B-066,BANCO-001,2026-07-13,2026-07-13,612654.00,COP,EX-066,Recaudo EX-066,credito,Proveedor Ficticio 07
+B-067,BANCO-001,2026-07-14,2026-07-14,620573.00,COP,EX-067,Recaudo EX-067,credito,Cliente Ficticio 08
+B-068,BANCO-001,2026-07-15,2026-07-15,-628492.00,COP,EX-068,Pago EX-068,debito,Proveedor Ficticio 09
+B-069,BANCO-001,2026-07-16,2026-07-16,636411.00,COP,EX-069,Recaudo EX-069,credito,Cliente Ficticio 10
+B-070,BANCO-001,2026-07-17,2026-07-17,644330.00,COP,EX-070,Recaudo EX-070,credito,Proveedor Ficticio 01
+B-071,BANCO-001,2026-07-18,2026-07-18,652249.00,COP,EX-071,Recaudo EX-071,credito,Cliente Ficticio 12
+B-072,BANCO-001,2026-07-19,2026-07-19,-660168.00,COP,EX-072,Pago EX-072,debito,Proveedor Ficticio 03
+B-073,BANCO-001,2026-07-20,2026-07-20,668087.00,COP,EX-073,Recaudo EX-073,credito,Cliente Ficticio 02
+B-074,BANCO-001,2026-07-21,2026-07-21,676006.00,COP,EX-074,Recaudo EX-074,credito,Proveedor Ficticio 05
+B-075,BANCO-001,2026-07-22,2026-07-22,683925.00,COP,EX-075,Recaudo EX-075,credito,Cliente Ficticio 04
+B-076,BANCO-001,2026-07-23,2026-07-23,-691844.00,COP,EX-076,Pago EX-076,debito,Proveedor Ficticio 07
+B-077,BANCO-001,2026-07-24,2026-07-24,699763.00,COP,EX-077,Recaudo EX-077,credito,Cliente Ficticio 06
+B-078,BANCO-001,2026-07-25,2026-07-25,707682.00,COP,EX-078,Recaudo EX-078,credito,Proveedor Ficticio 09
+B-079,BANCO-001,2026-07-26,2026-07-26,715601.00,COP,EX-079,Recaudo EX-079,credito,Cliente Ficticio 08
+B-080,BANCO-001,2026-07-27,2026-07-27,-723520.00,COP,EX-080,Pago EX-080,debito,Proveedor Ficticio 01
+B-081,BANCO-001,2026-07-01,2026-07-01,377.40,USD,EX-081,Recaudo EX-081,credito,Cliente Ficticio 10
+B-082,BANCO-001,2026-07-02,2026-07-02,414.50,USD,EX-082,Recaudo EX-082,credito,Proveedor Ficticio 03
+B-083,BANCO-001,2026-07-03,2026-07-03,451.60,USD,EX-083,Recaudo EX-083,credito,Cliente Ficticio 12
+B-084,BANCO-001,2026-07-04,2026-07-04,-488.00,USD,EX-084,Pago EX-084,debito,Proveedor Ficticio 05
+B-085,BANCO-001,2026-07-05,2026-07-05,525.10,USD,EX-085,Recaudo EX-085,credito,Cliente Ficticio 02
+B-086,BANCO-001,2026-07-05,2026-07-05,257300.00,COP,TRX-SG-01,Transferencia Contraparte Sugerida 01,credito,Contraparte Sugerida 01
+B-087,BANCO-001,2026-07-07,2026-07-07,304600.00,COP,TRX-SG-02,Transferencia Contraparte Sugerida 02,credito,Contraparte Sugerida 02
+B-088,BANCO-001,2026-07-09,2026-07-09,-351900.00,COP,TRX-SG-03,Transferencia Contraparte Sugerida 03,debito,Contraparte Sugerida 03
+B-089,BANCO-001,2026-07-11,2026-07-11,399200.00,COP,TRX-SG-04,Transferencia Contraparte Sugerida 04,credito,Contraparte Sugerida 04
+B-090,BANCO-001,2026-07-13,2026-07-13,446500.00,COP,TRX-SG-05,Transferencia Contraparte Sugerida 05,credito,Contraparte Sugerida 05
+B-091,BANCO-001,2026-07-15,2026-07-15,-493800.00,COP,TRX-SG-06,Transferencia Contraparte Sugerida 06,debito,Contraparte Sugerida 06
+B-092,BANCO-001,2026-07-17,2026-07-17,541100.00,COP,TRX-SG-07,Transferencia Contraparte Sugerida 07,credito,Contraparte Sugerida 07
+B-093,BANCO-001,2026-07-19,2026-07-19,588400.00,COP,TRX-SG-08,Transferencia Contraparte Sugerida 08,credito,Contraparte Sugerida 08
+B-094,BANCO-001,2026-07-21,2026-07-21,-635700.00,COP,TRX-SG-09,Transferencia Contraparte Sugerida 09,debito,Contraparte Sugerida 09
+B-095,BANCO-001,2026-07-23,2026-07-23,683000.00,COP,TRX-SG-10,Transferencia Contraparte Sugerida 10,credito,Contraparte Sugerida 10
+B-096,BANCO-001,2026-07-25,2026-07-25,730300.00,COP,TRX-SG-11,Transferencia Contraparte Sugerida 11,credito,Contraparte Sugerida 11
+B-097,BANCO-001,2026-07-04,2026-07-04,-425.75,USD,TRX-SG-12,Transferencia Contraparte Sugerida 12,debito,Contraparte Sugerida 12
+B-098,BANCO-001,2026-07-11,2026-07-11,309000.00,COP,G1N-01,Abono consolidado G1N-01,credito,Grupo Ficticio 1
+B-099,BANCO-001,2026-07-12,2026-07-12,-343000.00,COP,G1N-02,Abono consolidado G1N-02,debito,Grupo Ficticio 2
+B-100,BANCO-001,2026-07-13,2026-07-13,377000.00,COP,G1N-03,Abono consolidado G1N-03,credito,Grupo Ficticio 3
+B-101,BANCO-001,2026-07-14,2026-07-14,-411000.00,COP,G1N-04,Abono consolidado G1N-04,debito,Grupo Ficticio 4
+B-102,BANCO-001,2026-07-15,2026-07-15,445000.00,COP,G1N-05,Abono consolidado G1N-05,credito,Grupo Ficticio 5
+B-103,BANCO-001,2026-07-17,2026-07-17,-144000.00,COP,GN1-01,Parte bancaria A GN1-01,debito,Agrupador Ficticio 1
+B-104,BANCO-001,2026-07-17,2026-07-17,-96000.00,COP,GN1-01,Parte bancaria B GN1-01,debito,Agrupador Ficticio 1
+B-105,BANCO-001,2026-07-18,2026-07-18,163000.00,COP,GN1-02,Parte bancaria A GN1-02,credito,Agrupador Ficticio 2
+B-106,BANCO-001,2026-07-18,2026-07-18,107000.00,COP,GN1-02,Parte bancaria B GN1-02,credito,Agrupador Ficticio 2
+B-107,BANCO-001,2026-07-19,2026-07-19,-182000.00,COP,GN1-03,Parte bancaria A GN1-03,debito,Agrupador Ficticio 3
+B-108,BANCO-001,2026-07-19,2026-07-19,-118000.00,COP,GN1-03,Parte bancaria B GN1-03,debito,Agrupador Ficticio 3
+B-109,BANCO-001,2026-07-20,2026-07-20,201000.00,COP,GN1-04,Parte bancaria A GN1-04,credito,Agrupador Ficticio 4
+B-110,BANCO-001,2026-07-20,2026-07-20,129000.00,COP,GN1-04,Parte bancaria B GN1-04,credito,Agrupador Ficticio 4
+B-111,BANCO-001,2026-07-23,2026-07-23,300000.00,COP,GNN-01,Lote banco A GNN-01,credito,Lote Ficticio 1
+B-112,BANCO-001,2026-07-23,2026-07-23,450000.00,COP,GNN-01,Lote banco B GNN-01,credito,Lote Ficticio 1
+B-113,BANCO-001,2026-07-24,2026-07-24,360000.00,COP,GNN-02,Lote banco A GNN-02,credito,Lote Ficticio 2
+B-114,BANCO-001,2026-07-24,2026-07-24,540000.00,COP,GNN-02,Lote banco B GNN-02,credito,Lote Ficticio 2
+B-115,BANCO-001,2026-07-26,2026-07-26,777000.00,COP,AMB-01,Abono ambiguo 1,credito,Cliente Ambiguo Ficticio
+B-116,BANCO-001,2026-07-26,2026-07-26,777000.00,COP,AMB-01,Abono ambiguo 2,credito,Cliente Ambiguo Ficticio
+B-117,BANCO-001,2026-07-28,2026-07-28,930000.00,COP,P-B-01,Movimiento bancario pendiente P-B-01,credito,Contraparte Pendiente
+B-118,BANCO-001,2026-07-28,2026-07-28,-410000.00,COP,P-B-02,Movimiento bancario pendiente P-B-02,debito,Contraparte Pendiente
+B-119,BANCO-001,2026-07-28,2026-07-28,1250000.00,COP,P-B-03,Movimiento bancario pendiente P-B-03,credito,Contraparte Pendiente
+B-120,BANCO-001,2026-07-28,2026-07-28,-1250000.00,COP,P-B-04,Movimiento bancario pendiente P-B-04,debito,Contraparte Pendiente

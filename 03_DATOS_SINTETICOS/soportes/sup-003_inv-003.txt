@@ -1,0 +1,6 @@
+SOPORTE SINTÉTICO PARA DEMOSTRACIÓN
+support_id=SUP-003
+invoice_id=INV-003
+clasificacion=FICTICIO_NO_TRIBUTARIO
+Este archivo no representa una factura electrónica ni un documento DIAN.
+No contiene datos personales, credenciales ni información empresarial real.

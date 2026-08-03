@@ -1,0 +1,27 @@
+# Cuadre — control de versiones de la entrega
+# No excluye 03_DATOS_SINTETICOS/ (insumos oficiales con huella SHA-256) ni
+# .claude/skills/cuadre-financiero/SKILL.md (Skill reutilizable entregable).
+
+# Bytecode y cachés de Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+*.egg-info/
+
+# Base de datos de ejecución y artefactos generados por corridas reales
+resultados/*.sqlite3
+resultados/*.sqlite3-wal
+resultados/*.sqlite3-shm
+resultados/adjuntos/*
+resultados/importar/*
+
+# Configuración local de Claude Code (permisos de sesión, no entregable)
+.claude/settings.local.json
+
+# Temporales del sistema y editores
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+*.swp

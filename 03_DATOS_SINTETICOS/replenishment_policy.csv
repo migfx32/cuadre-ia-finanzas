@@ -1,0 +1,8 @@
+sku,policy_version,effective_date,demand_window_days,lead_time_days,review_period_days,safety_stock,min_order_qty,order_multiple,preferred_vendor_id,unit_price,currency
+SKU-001,POL-1.0,2026-07-01,30,7,7,20,50,10,V-001,5000.00,COP
+SKU-002,POL-1.0,2026-07-01,30,8,7,8,20,5,V-002,12000.00,COP
+SKU-003,POL-1.0,2026-07-01,30,6,7,15,40,10,V-003,8000.00,COP
+SKU-004,POL-1.0,2026-07-01,30,10,7,5,10,5,V-004,25000.00,COP
+SKU-005,POL-1.0,2026-07-01,30,5,7,10,20,5,V-005,18000.00,COP
+SKU-006,POL-1.0,2026-07-01,30,9,7,8,20,10,V-006,22000.00,COP
+SKU-007,POL-1.0,2026-07-01,30,6,7,12,30,10,V-001,14500.00,COP

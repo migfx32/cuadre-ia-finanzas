@@ -1,0 +1,286 @@
+/* Cuadre — hoja única. Sin marcos externos: sólo CSS estándar.
+   El color nunca es el único portador de significado: todo estado lleva texto. */
+
+:root {
+  --fondo: #f5f6f8;
+  --papel: #ffffff;
+  --borde: #d8dce3;
+  --tinta: #16181d;
+  --tinta-suave: #5b6270;
+  --acento: #14486b;
+  --acento-claro: #e6eff6;
+  --ok: #14663a;
+  --ok-fondo: #e4f3ea;
+  --alerta: #8a5a00;
+  --alerta-fondo: #fdf1dc;
+  --error: #a01c25;
+  --error-fondo: #fbe7e8;
+  --foco: #0b6ec4;
+  --radio: 10px;
+  --sombra: 0 1px 2px rgba(16, 24, 40, .06), 0 4px 12px rgba(16, 24, 40, .05);
+  --mono: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --fondo: #14161a; --papel: #1c1f25; --borde: #333944; --tinta: #eef1f5;
+    --tinta-suave: #a4adbb; --acento: #7fc0ea; --acento-claro: #1d2b36;
+    --ok: #74d69f; --ok-fondo: #16301f; --alerta: #e9bd6b; --alerta-fondo: #33280f;
+    --error: #f2969c; --error-fondo: #3a1a1d; --foco: #7fc0ea;
+  }
+}
+
+* { box-sizing: border-box; }
+
+/* `hidden` manda sobre cualquier `display` de clase. Sin esta regla, .modal
+   (display:flex) gana por especificidad a la hoja del navegador y la capa
+   bloquearía la navegación desde la carga. La regla de impresión
+   `.vista[hidden]` (0,2,0) sigue ganando sobre ésta (0,1,0). */
+[hidden] { display: none !important; }
+
+body {
+  margin: 0;
+  background: var(--fondo);
+  color: var(--tinta);
+  font: 15px/1.5 system-ui, "Segoe UI", Roboto, sans-serif;
+}
+
+h1 { font-size: 1.35rem; margin: 0; }
+h2 { font-size: 1.15rem; margin: 0 0 .5rem; }
+h3 { font-size: .95rem; margin: 0 0 .5rem; letter-spacing: .01em; }
+
+code, .mono { font-family: var(--mono); font-size: .85em; }
+
+/* Foco siempre visible: la navegación por teclado no puede quedar a ciegas. */
+:focus-visible {
+  outline: 3px solid var(--foco);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+.salto {
+  position: absolute; left: -9999px; top: 0; z-index: 50;
+  background: var(--acento); color: #fff; padding: .6rem 1rem;
+}
+.salto:focus { left: .5rem; top: .5rem; }
+
+/* ── Cabecera ─────────────────────────────────────────────── */
+.cabecera {
+  display: flex; flex-wrap: wrap; gap: 1rem; align-items: center;
+  justify-content: space-between;
+  padding: .9rem 1.25rem; background: var(--papel);
+  border-bottom: 1px solid var(--borde);
+}
+.marca { display: flex; gap: .75rem; align-items: center; }
+.logo { font-size: 1.8rem; color: var(--acento); line-height: 1; }
+.sub { margin: .15rem 0 0; color: var(--tinta-suave); font-size: .82rem; }
+
+.controles { display: flex; gap: 1rem; align-items: flex-end; flex-wrap: wrap; }
+.ayuda { margin: 0; font-size: .74rem; color: var(--tinta-suave); }
+
+.interruptor { display: flex; gap: .4rem; align-items: center; font-size: .85rem; cursor: pointer; }
+
+.aviso-datos {
+  margin: 0; padding: .55rem 1.25rem; font-size: .8rem;
+  background: var(--alerta-fondo); color: var(--alerta);
+  border-bottom: 1px solid var(--borde);
+}
+.aviso-linea {
+  font-size: .82rem; color: var(--alerta); background: var(--alerta-fondo);
+  padding: .5rem .75rem; border-radius: var(--radio); border: 1px solid var(--borde);
+}
+
+/* ── Pestañas ─────────────────────────────────────────────── */
+.pestanas {
+  display: flex; gap: .25rem; overflow-x: auto; padding: .5rem 1rem 0;
+  background: var(--papel); border-bottom: 1px solid var(--borde);
+  position: sticky; top: 0; z-index: 20;
+}
+.pestana {
+  border: 1px solid transparent; border-bottom: none; background: none;
+  color: var(--tinta-suave); padding: .55rem .9rem; cursor: pointer;
+  border-radius: var(--radio) var(--radio) 0 0; font-size: .9rem; white-space: nowrap;
+}
+.pestana:hover { background: var(--acento-claro); color: var(--tinta); }
+.pestana[aria-current="page"] {
+  background: var(--fondo); color: var(--acento); font-weight: 600;
+  border-color: var(--borde); box-shadow: inset 0 3px 0 var(--acento);
+}
+
+.barra-estado { padding: 0 1.25rem; min-height: 1.6rem; font-size: .84rem; }
+.barra-estado:empty { min-height: 0; }
+.barra-estado .msg { display: inline-block; padding: .35rem .7rem; border-radius: var(--radio); }
+.msg.ok { background: var(--ok-fondo); color: var(--ok); }
+.msg.error { background: var(--error-fondo); color: var(--error); }
+.msg.info { background: var(--acento-claro); color: var(--acento); }
+.msg.cargando::before { content: "⏳ "; }
+.msg.ok::before { content: "✓ "; }
+.msg.error::before { content: "✕ "; }
+
+main { padding: 1rem 1.25rem 3rem; }
+
+.fila-acciones {
+  display: flex; flex-wrap: wrap; gap: .75rem; align-items: center;
+  justify-content: space-between; margin-bottom: .75rem;
+}
+.botonera { display: flex; gap: .5rem; flex-wrap: wrap; }
+
+/* ── Controles ────────────────────────────────────────────── */
+.btn {
+  font: inherit; font-size: .87rem; padding: .45rem .85rem; cursor: pointer;
+  background: var(--papel); color: var(--tinta);
+  border: 1px solid var(--borde); border-radius: var(--radio);
+  text-decoration: none; display: inline-block;
+}
+.btn:hover:not(:disabled) { background: var(--acento-claro); border-color: var(--acento); }
+.btn:disabled { opacity: .5; cursor: not-allowed; }
+.btn.primario { background: var(--acento); color: #fff; border-color: var(--acento); }
+.btn.primario:hover:not(:disabled) { filter: brightness(1.12); }
+.btn.pequeno { padding: .25rem .55rem; font-size: .78rem; }
+
+.campo { display: flex; flex-direction: column; gap: .2rem; font-size: .78rem; color: var(--tinta-suave); }
+.campo.crece { flex: 1 1 14rem; }
+select, input, textarea {
+  font: inherit; font-size: .87rem; padding: .4rem .55rem; color: var(--tinta);
+  background: var(--papel); border: 1px solid var(--borde); border-radius: var(--radio);
+  /* Un control nunca debe ser más ancho que su caja: el selector de archivo
+     medía 358 px y sobresalía del panel en una ventana de 390. */
+  max-width: 100%;
+}
+textarea { resize: vertical; width: 100%; }
+.req { color: var(--error); font-weight: 600; }
+
+.filtros {
+  display: flex; gap: .75rem; flex-wrap: wrap; align-items: flex-end;
+  background: var(--papel); padding: .7rem .85rem; border: 1px solid var(--borde);
+  border-radius: var(--radio); margin-bottom: .85rem;
+}
+
+/* ── Contenedores ─────────────────────────────────────────── */
+.panel {
+  background: var(--papel); border: 1px solid var(--borde);
+  border-radius: var(--radio); padding: .9rem; box-shadow: var(--sombra);
+  margin-bottom: 1rem;
+}
+/* `min(Xrem, 100%)` evita que el mínimo fijo de la columna supere el ancho
+   disponible en una ventana estrecha. */
+.rejilla-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(20rem, 100%), 1fr)); gap: 1rem; }
+.mesa { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(17rem, 100%), 1fr)); gap: 1rem; }
+.columna .contenido-panel { font-size: .85rem; }
+
+/* Un elemento de rejilla nace con `min-width: auto`: su mínimo es el de su
+   contenido. Una tabla ancha dentro de `.desplazable` estiraba así la columna
+   —y con ella la página entera— hasta 633 px en una ventana de 390. Con el
+   mínimo en cero la columna cabe y la tabla se desplaza dentro de su caja,
+   que es justo para lo que existe `.desplazable`. */
+.rejilla-2 > *, .mesa > *, .tarjetas > * { min-width: 0; }
+
+.tarjetas { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(11rem, 100%), 1fr)); gap: .75rem; margin-bottom: 1rem; }
+.tarjeta {
+  background: var(--papel); border: 1px solid var(--borde); border-radius: var(--radio);
+  padding: .75rem .85rem; box-shadow: var(--sombra);
+}
+.tarjeta .etiqueta { font-size: .74rem; color: var(--tinta-suave); text-transform: uppercase; letter-spacing: .04em; }
+.tarjeta .valor { font-size: 1.4rem; font-weight: 650; margin: .15rem 0; font-variant-numeric: tabular-nums; }
+.tarjeta .nota { font-size: .76rem; color: var(--tinta-suave); }
+
+.analogia {
+  background: var(--acento-claro); border-left: 4px solid var(--acento);
+  padding: .6rem .85rem; border-radius: 0 var(--radio) var(--radio) 0;
+  font-size: .85rem; margin: 0 0 1rem;
+}
+.analogia::before { content: "Analogía — "; font-weight: 650; }
+
+/* ── Tablas ───────────────────────────────────────────────── */
+.desplazable { overflow: auto; max-width: 100%; border: 1px solid var(--borde); border-radius: var(--radio); background: var(--papel); }
+.desplazable.alto { max-height: 30rem; }
+
+table { border-collapse: collapse; width: 100%; font-size: .83rem; }
+caption { text-align: left; padding: .5rem .7rem; color: var(--tinta-suave); font-size: .8rem; }
+th, td { padding: .45rem .6rem; text-align: left; border-bottom: 1px solid var(--borde); vertical-align: top; }
+thead th {
+  position: sticky; top: 0; z-index: 2; background: var(--papel);
+  border-bottom: 2px solid var(--borde); font-size: .76rem; text-transform: uppercase;
+  letter-spacing: .03em; color: var(--tinta-suave); white-space: nowrap;
+}
+tbody tr:hover { background: var(--acento-claro); }
+tbody tr[aria-selected="true"] { background: var(--acento-claro); box-shadow: inset 3px 0 0 var(--acento); }
+td.num { text-align: right; font-variant-numeric: tabular-nums; font-family: var(--mono); white-space: nowrap; }
+
+/* ── Etiquetas de estado: color + texto, nunca sólo color ── */
+.chips { display: flex; flex-wrap: wrap; gap: .4rem; margin-bottom: .8rem; }
+.chip {
+  font-size: .76rem; padding: .2rem .55rem; border-radius: 999px;
+  border: 1px solid var(--borde); background: var(--papel);
+}
+.chip .n { font-weight: 700; font-variant-numeric: tabular-nums; }
+
+.marca-estado {
+  display: inline-block; font-size: .74rem; padding: .12rem .5rem; border-radius: 999px;
+  border: 1px solid currentColor; white-space: nowrap;
+}
+.e-ok { color: var(--ok); background: var(--ok-fondo); }
+.e-alerta { color: var(--alerta); background: var(--alerta-fondo); }
+.e-error { color: var(--error); background: var(--error-fondo); }
+.e-neutro { color: var(--tinta-suave); background: var(--fondo); }
+
+.lista-limpia { list-style: none; margin: .4rem 0; padding: 0; }
+.lista-limpia li { padding: .3rem 0; border-bottom: 1px solid var(--borde); font-size: .84rem; }
+.lista-limpia li:last-child { border-bottom: none; }
+
+.par { display: flex; justify-content: space-between; gap: 1rem; padding: .22rem 0; font-size: .84rem; }
+.par dt { color: var(--tinta-suave); }
+.par dd { margin: 0; font-family: var(--mono); font-size: .8rem; text-align: right; word-break: break-all; }
+
+.vacio, .cargando-caja {
+  padding: 1.5rem; text-align: center; color: var(--tinta-suave); font-size: .87rem;
+}
+.vacio::before { content: "∅ "; }
+
+/* ── Cadena de trazabilidad ───────────────────────────────── */
+.cadena { list-style: none; margin: 0; padding: 0; }
+.cadena li {
+  border-left: 3px solid var(--acento); padding: .5rem .8rem; margin-bottom: .5rem;
+  background: var(--papel); border-radius: 0 var(--radio) var(--radio) 0;
+}
+.cadena .paso { font-weight: 650; font-size: .84rem; color: var(--acento); }
+.cadena .detalle { font-size: .85rem; }
+.cadena .valor { font-family: var(--mono); font-size: .74rem; color: var(--tinta-suave); word-break: break-all; }
+
+/* ── Modal ────────────────────────────────────────────────── */
+.modal {
+  position: fixed; inset: 0; background: rgba(10, 14, 20, .55);
+  display: flex; align-items: center; justify-content: center; padding: 1rem; z-index: 40;
+}
+.caja-modal {
+  background: var(--papel); border-radius: var(--radio); padding: 1.1rem;
+  max-width: 34rem; width: 100%; max-height: 85vh; overflow: auto; box-shadow: var(--sombra);
+}
+.caja-modal label { display: block; font-size: .8rem; color: var(--tinta-suave); margin-top: .6rem; }
+.caja-modal input, .caja-modal textarea { width: 100%; }
+
+.pie {
+  padding: 1rem 1.25rem 2rem; font-size: .78rem; color: var(--tinta-suave);
+  border-top: 1px solid var(--borde); background: var(--papel);
+}
+.pie p { margin: 0; max-width: 62rem; }
+
+/* ── Móvil ────────────────────────────────────────────────── */
+@media (max-width: 640px) {
+  .cabecera { padding: .7rem .9rem; }
+  main { padding: .8rem .9rem 3rem; }
+  .mesa, .rejilla-2 { grid-template-columns: minmax(0, 1fr); }
+  .desplazable.alto { max-height: 22rem; }
+  table { font-size: .78rem; }
+  th, td { padding: .35rem .45rem; }
+  .pestana { padding: .5rem .65rem; font-size: .82rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; }
+}
+
+@media print {
+  .pestanas, .botonera, .filtros, .modal { display: none !important; }
+  .vista[hidden] { display: block !important; }
+}

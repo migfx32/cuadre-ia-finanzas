@@ -1,0 +1,13 @@
+po_id,vendor_id,vendor_name,sku,order_date,expected_date,quantity,unit_price,currency,status
+PO-001,V-001,Proveedor Andino Ficticio SAS,SKU-001,2026-07-02,2026-07-08,100,5000.00,COP,recibido
+PO-002,V-002,Suministros Medellín Ficticios SAS,SKU-002,2026-07-03,2026-07-10,100,12000.00,COP,parcial
+PO-003,V-003,Empaques del Valle Ficticios SAS,SKU-003,2026-07-04,2026-07-11,100,8000.00,COP,recibido
+PO-004,V-004,Tecnología Paisa Ficticia SAS,SKU-004,2026-07-05,2026-07-13,40,25000.00,COP,recibido
+PO-005,V-005,Aseo Empresarial Ficticio SAS,SKU-005,2026-07-06,2026-07-12,50,18000.00,COP,abierto
+PO-006,V-006,Café Oficina Ficticio SAS,SKU-006,2026-07-07,2026-07-15,80,22000.00,COP,abierto
+PO-007,V-001,Proveedor Andino Ficticio SAS,SKU-007,2026-07-08,2026-07-14,60,14500.00,COP,recibido
+PO-008,V-002,Suministros Medellín Ficticios SAS,SKU-008,2026-07-09,2026-07-18,30,42000.00,COP,parcial
+PO-009,V-003,Empaques del Valle Ficticios SAS,SKU-003,2026-07-10,2026-07-17,75,8100.00,COP,recibido
+PO-010,V-004,Tecnología Paisa Ficticia SAS,SKU-004,2026-07-11,2026-07-19,20,25000.00,COP,recibido
+PO-011,V-005,Aseo Empresarial Ficticio SAS,SKU-005,2026-07-12,2026-07-20,45,17800.00,COP,recibido
+PO-012,V-006,Café Oficina Ficticio SAS,SKU-006,2026-07-13,2026-07-22,50,22000.00,COP,cancelado

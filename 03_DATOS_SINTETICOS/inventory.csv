@@ -1,0 +1,9 @@
+sku,description,on_hand,unit_cost,currency,preferred_vendor_id
+SKU-001,Papel carta resma,35,5000.00,COP,V-001
+SKU-002,Tóner impresora,8,12000.00,COP,V-002
+SKU-003,Caja empaque mediana,42,8000.00,COP,V-003
+SKU-004,Accesorio tecnológico,5,25000.00,COP,V-004
+SKU-005,Kit de aseo,18,18000.00,COP,V-005
+SKU-006,Café institucional,6,22000.00,COP,V-006
+SKU-007,Carpeta archivo,75,14500.00,COP,V-001
+SKU-008,Dispositivo demostrativo,2,42000.00,COP,V-002

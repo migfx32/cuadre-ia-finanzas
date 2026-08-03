@@ -1,0 +1,10 @@
+receipt_id,po_id,sku,receipt_date,quantity,condition_status
+REC-001,PO-001,SKU-001,2026-07-08,100,conforme
+REC-002,PO-002,SKU-002,2026-07-10,60,conforme
+REC-003,PO-003,SKU-003,2026-07-11,100,conforme
+REC-004,PO-004,SKU-004,2026-07-13,40,conforme
+REC-005,PO-007,SKU-007,2026-07-14,60,conforme
+REC-006,PO-008,SKU-008,2026-07-18,10,conforme
+REC-007,PO-009,SKU-003,2026-07-17,75,conforme
+REC-008,PO-010,SKU-004,2026-07-19,20,conforme
+REC-009,PO-011,SKU-005,2026-07-20,45,conforme

@@ -1,0 +1,97 @@
+{
+  "schema_version": "2.0.0",
+  "dataset_id": "CUADRE-SYNTH-2026-07-V2",
+  "classification": "SINTETICO_CREADO_PARA_DEMOSTRACION",
+  "official_additional_assets_available": false,
+  "statement": "Smart Ranks no publicó un paquete adicional; este escenario fue generado por el participante con datos ficticios.",
+  "period": {
+    "start": "2026-07-01",
+    "end": "2026-07-31",
+    "timezone": "America/Bogota"
+  },
+  "accounts": [
+    {
+      "account_id": "BANCO-001",
+      "name": "Cuenta operativa demostrativa",
+      "currencies": [
+        "COP",
+        "USD"
+      ]
+    }
+  ],
+  "users": [
+    {
+      "user_id": "ana",
+      "display_name": "Ana",
+      "role": "preparadora"
+    },
+    {
+      "user_id": "carlos",
+      "display_name": "Carlos",
+      "role": "revisor"
+    },
+    {
+      "user_id": "elena",
+      "display_name": "Elena",
+      "role": "auditora"
+    }
+  ],
+  "rules": {
+    "version": "CUADRE-RULES-1.0",
+    "amount_tolerance": {
+      "COP": "0.00",
+      "USD": "0.00",
+      "origin": "supuesto_sintetico_explicito"
+    },
+    "date_tolerance_days": {
+      "value": 3,
+      "origin": "supuesto_sintetico_explicito"
+    },
+    "textual_similarity_threshold": {
+      "value": 0.72,
+      "origin": "supuesto_sintetico_explicito"
+    },
+    "maximum_group_size_per_side": 4,
+    "group_amount_tolerance": "0.00",
+    "materiality": {
+      "COP": "500000.00",
+      "USD": "100.00",
+      "origin": "supuesto_sintetico_explicito"
+    },
+    "automatic_statuses": [
+      "exacto_1_a_1"
+    ],
+    "mandatory_human_review": [
+      "sugerido",
+      "agrupado",
+      "ambiguo",
+      "excepcion",
+      "factura_inconsistente",
+      "pedido_sugerido"
+    ]
+  },
+  "close_conditions": [
+    "todas_las_filas_clasificadas",
+    "diferencia_por_moneda_igual_a_cero",
+    "sin_excepciones_criticas_abiertas",
+    "revisor_distinto_del_preparador",
+    "motivo_y_evidencia_registrados"
+  ],
+  "ai_policy": {
+    "default_mode": "offline",
+    "may": [
+      "explicar_excepciones",
+      "proponer_causas",
+      "redactar_preguntas",
+      "resumir_pendientes"
+    ],
+    "may_not": [
+      "calcular_cifras",
+      "cambiar_resultados",
+      "crear_tolerancias",
+      "aprobar",
+      "cerrar",
+      "emitir_pedidos"
+    ]
+  }
+}

@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Cuadre — conciliación, facturas, descuadres y reposición</title>
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+
+<a class="salto" href="#principal">Saltar al contenido</a>
+
+<header class="cabecera">
+  <div class="marca">
+    <span class="logo" aria-hidden="true">◧</span>
+    <div>
+      <h1>Cuadre</h1>
+      <p class="sub" id="sub-dataset">Cargando escenario…</p>
+    </div>
+  </div>
+
+  <div class="controles">
+    <label class="campo" for="sel-usuario">
+      <span>Actuar como</span>
+      <select id="sel-usuario" aria-describedby="ayuda-rol"></select>
+    </label>
+    <p class="ayuda" id="ayuda-rol">Roles simulados: no son autenticación.</p>
+
+    <label class="interruptor" for="chk-aprendizaje">
+      <input type="checkbox" id="chk-aprendizaje">
+      <span>Modo aprendizaje</span>
+    </label>
+  </div>
+</header>
+
+<p class="aviso-datos" role="note">
+  <strong>Datos ficticios.</strong> Nombres, NIT, CUFE, importes y políticas fueron creados para
+  esta demostración. Validación DIAN <strong>simulada</strong>. La aplicación sólo escucha en
+  <code>127.0.0.1</code> y no envía datos a ningún servicio externo.
+</p>
+
+<nav class="pestanas" aria-label="Secciones">
+  <button class="pestana" data-vista="tablero" aria-current="page">Cierre</button>
+  <button class="pestana" data-vista="conciliacion">Conciliación</button>
+  <button class="pestana" data-vista="facturas">Facturas</button>
+  <button class="pestana" data-vista="excepciones">Descuadres</button>
+  <button class="pestana" data-vista="pedidos">Reposición</button>
+  <button class="pestana" data-vista="trazabilidad">Trazabilidad</button>
+  <button class="pestana" data-vista="auditoria">Auditoría</button>
+</nav>
+
+<div class="barra-estado" id="barra-estado" role="status" aria-live="polite"></div>
+
+<main id="principal">
+
+<!-- ────────────────────────── Cierre ────────────────────────── -->
+<section class="vista" id="vista-tablero">
+  <div class="fila-acciones">
+    <h2>Centro de cierre</h2>
+    <div class="botonera">
+      <button class="btn" id="btn-ejecutar">Ejecutar escenario</button>
+      <button class="btn" id="btn-refrescar">Actualizar</button>
+    </div>
+  </div>
+
+  <p class="analogia" data-aprendizaje hidden>
+    Cerrar un periodo es como cerrar una maleta: que el peso coincida no basta si falta una
+    prenda dentro. Por eso las cinco condiciones se exigen todas, no la mejor de ellas.
+  </p>
+
+  <div class="tarjetas" id="tarjetas-kpi"></div>
+
+  <div class="rejilla-2">
+    <article class="panel">
+      <h3>¿Se puede cerrar el periodo?</h3>
+      <div id="estado-cierre"></div>
+      <form class="formulario" id="form-cierre">
+        <label for="cierre-motivo">Motivo del cierre <span class="req">(obligatorio)</span></label>
+        <textarea id="cierre-motivo" rows="2" placeholder="Ej.: Conciliación de julio revisada con extractos."></textarea>
+        <label for="cierre-evidencia">Evidencia <span class="req">(obligatoria)</span></label>
+        <input type="text" id="cierre-evidencia" placeholder="Ej.: ACTA-CIERRE-2026-07">
+        <div class="botonera">
+          <button class="btn" type="button" id="btn-preparar">Enviar a revisión</button>
+          <button class="btn primario" type="button" id="btn-cerrar">Cerrar periodo</button>
+          <button class="btn" type="button" id="btn-reabrir">Reabrir</button>
+        </div>
+      </form>
+    </article>
+
+    <article class="panel">
+      <h3>Saldos y totales por moneda</h3>
+      <div class="desplazable" id="tabla-saldos"></div>
+      <h3>Próximos vencimientos</h3>
+      <div class="desplazable" id="tabla-vencimientos"></div>
+    </article>
+  </div>
+</section>
+
+<!-- ────────────────────────── Conciliación ────────────────────────── -->
+<section class="vista" id="vista-conciliacion" hidden>
+  <div class="fila-acciones">
+    <h2>Mesa de conciliación</h2>
+    <div class="botonera">
+      <button class="btn" id="btn-importar">Importar lote en vivo</button>
+    </div>
+  </div>
+
+  <p class="analogia" data-aprendizaje hidden>
+    Emparejar movimientos es como emparejar medias recién lavadas: cada media se usa una sola vez
+    y, si dos son idénticas, no se inventa el par — decide una persona.
+  </p>
+
+  <div class="filtros" role="search">
+    <label class="campo"><span>Estado</span>
+      <select id="f-estado">
+        <option value="">Todos</option>
+        <option value="ambiguo">Ambiguo</option>
+        <option value="pendiente">Pendiente</option>
+        <option value="grupo_n_a_n">Grupo N:N</option>
+        <option value="grupo_n_a_1">Grupo N:1</option>
+        <option value="grupo_1_a_n">Grupo 1:N</option>
+        <option value="sugerido_1_a_1">Sugerido 1:1</option>
+        <option value="exacto_1_a_1">Exacto 1:1</option>
+      </select>
+    </label>
+    <label class="campo"><span>Moneda</span>
+      <select id="f-moneda"><option value="">Todas</option><option>COP</option><option>USD</option></select>
+    </label>
+    <label class="campo crece"><span>Buscar</span>
+      <input type="search" id="f-busqueda" placeholder="id, referencia, contraparte…">
+    </label>
+  </div>
+
+  <div id="resumen-conciliacion" class="chips"></div>
+
+  <div class="mesa">
+    <div class="panel columna">
+      <h3>1. Movimiento seleccionado</h3>
+      <div id="panel-banco" class="contenido-panel"></div>
+    </div>
+    <div class="panel columna">
+      <h3>2. Contraparte y candidatos</h3>
+      <div id="panel-contable" class="contenido-panel"></div>
+    </div>
+    <div class="panel columna">
+      <h3>3. Decisión</h3>
+      <div id="panel-decision" class="contenido-panel"></div>
+    </div>
+  </div>
+
+  <div class="desplazable alto" id="tabla-conciliacion"></div>
+</section>
+
+<!-- ────────────────────────── Facturas ────────────────────────── -->
+<section class="vista" id="vista-facturas" hidden>
+  <h2>Facturas y soportes</h2>
+  <p class="analogia" data-aprendizaje hidden>
+    La comparación de tres vías es como recibir un domicilio: lo que pediste, lo que llegó y lo
+    que te cobran deben decir lo mismo. Si uno de los tres discrepa, no se paga: se pregunta.
+  </p>
+  <p class="aviso-linea">Estado DIAN <strong>simulado</strong>: no se calcula CUFE ni se valida UBL.</p>
+  <div id="resumen-facturas" class="chips"></div>
+  <div class="desplazable alto" id="tabla-facturas"></div>
+  <div class="panel" id="detalle-factura"></div>
+</section>
+
+<!-- ────────────────────────── Descuadres ────────────────────────── -->
+<section class="vista" id="vista-excepciones" hidden>
+  <h2>Descuadres y expedientes</h2>
+  <p class="analogia" data-aprendizaje hidden>
+    Un expediente es la carpeta de un caso abierto: tiene responsable, fecha límite y todo lo que
+    se hizo. Se cierra con evidencia, nunca por cansancio.
+  </p>
+  <div class="filtros">
+    <label class="campo"><span>Estado</span><select id="f-exc-estado"><option value="">Todos</option></select></label>
+    <label class="campo"><span>Categoría</span><select id="f-exc-categoria"><option value="">Todas</option></select></label>
+    <label class="campo"><span>Prioridad</span>
+      <select id="f-exc-prioridad"><option value="">Todas</option><option>alta</option><option>media</option><option>baja</option></select>
+    </label>
+  </div>
+  <div id="resumen-excepciones" class="chips"></div>
+  <div class="desplazable alto" id="tabla-excepciones"></div>
+  <div class="panel" id="detalle-expediente"></div>
+</section>
+
+<!-- ────────────────────────── Reposición ────────────────────────── -->
+<section class="vista" id="vista-pedidos" hidden>
+  <h2>Sugerencias de reposición</h2>
+  <p class="analogia" data-aprendizaje hidden>
+    El punto de pedido es la marca de gasolina que indica «busca bomba». No llena el tanque por ti:
+    avisa con tiempo para que decidas.
+  </p>
+  <p class="aviso-linea">
+    <strong>Ninguna sugerencia crea una orden de compra.</strong> La acción máxima del sistema es
+    preparar una solicitud de cotización para que una persona decida.
+  </p>
+  <div class="filtros">
+    <label class="campo"><span>Variación de demanda</span>
+      <input type="range" id="sim-demanda" min="-20" max="50" step="5" value="0">
+      <output id="out-demanda">0 %</output>
+    </label>
+    <label class="campo"><span>Días extra de plazo</span>
+      <input type="range" id="sim-plazo" min="0" max="15" step="1" value="0">
+      <output id="out-plazo">0 días</output>
+    </label>
+    <button class="btn" id="btn-simular">Simular</button>
+    <button class="btn" id="btn-restaurar">Volver al caso base</button>
+  </div>
+  <div id="resumen-pedidos" class="chips"></div>
+  <div class="desplazable alto" id="tabla-pedidos"></div>
+</section>
+
+<!-- ────────────────────────── Trazabilidad ────────────────────────── -->
+<section class="vista" id="vista-trazabilidad" hidden>
+  <h2>Trazabilidad de una cifra</h2>
+  <p class="analogia" data-aprendizaje hidden>
+    Es el recibo del recibo: de dónde salió el número, qué archivo lo trajo, qué regla lo movió y
+    quién decidió sobre él.
+  </p>
+  <form class="filtros" id="form-traza">
+    <label class="campo crece"><span>Identificador</span>
+      <input type="search" id="traza-id" placeholder="B-001, L-045, M-0007, INV-003, SKU-002, EXC-005">
+    </label>
+    <button class="btn primario" type="submit">Trazar</button>
+  </form>
+  <div id="resultado-traza"></div>
+</section>
+
+<!-- ────────────────────────── Auditoría ────────────────────────── -->
+<section class="vista" id="vista-auditoria" hidden>
+  <h2>Auditoría encadenada</h2>
+  <p class="analogia" data-aprendizaje hidden>
+    Cada evento sella al anterior con su huella, como una fila de sellos de cera: si alguien altera
+    uno, todos los siguientes dejan de encajar y el sistema señala exactamente dónde.
+  </p>
+  <div class="botonera">
+    <button class="btn" id="btn-verificar">Verificar cadena e integridad de fuentes</button>
+    <a class="btn" id="btn-exportar-json" href="/api/audit/export?formato=json&amp;usuario=elena" download>Exportar JSON</a>
+    <a class="btn" id="btn-exportar-csv" href="/api/audit/export?formato=csv&amp;usuario=elena" download>Exportar CSV</a>
+  </div>
+  <div id="estado-cadena"></div>
+  <div class="desplazable alto" id="tabla-eventos"></div>
+</section>
+
+</main>
+
+<div class="modal" id="modal" hidden>
+  <div class="caja-modal" role="dialog" aria-modal="true" aria-labelledby="modal-titulo">
+    <h3 id="modal-titulo">Acción</h3>
+    <div id="modal-cuerpo"></div>
+    <div class="botonera">
+      <button class="btn" id="modal-cancelar">Cancelar</button>
+      <button class="btn primario" id="modal-aceptar">Confirmar</button>
+    </div>
+  </div>
+</div>
+
+<footer class="pie">
+  <p>
+    Cuadre — demostración local con datos sintéticos. Las explicaciones las redacta un
+    <strong>asistente local basado en reglas</strong>: plantillas del propio programa,
+    <strong>sin modelo de lenguaje ni servicio externo</strong>. Explica y propone preguntas;
+    <strong>no calcula, no aprueba, no modifica cifras y no emite pedidos</strong>.
+    Ningún secreto ni variable del entorno se guarda, se muestra ni se exporta.
+  </p>
+</footer>
+
+<script src="/app.js"></script>
+</body>
+</html>

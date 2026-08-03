@@ -1,0 +1,27 @@
+Ejecuta ahora la construcción completa de la solución final del reto Cuadre en esta carpeta. No te limites a describir, resumir, auditar o proponer un plan: planifica internamente y continúa inmediatamente con implementación, pruebas, corrección, documentación y preparación de la demo hasta cumplir la definición de terminado.
+
+Orden de trabajo obligatorio:
+
+1. Lee `CLAUDE.md`, `04_INSUMOS_CONSTRUCCION/00_FICHA_RETO_Y_DECISIONES.md`, `03_DATOS_SINTETICOS/demo_configuration.json`, `04_INSUMOS_CONSTRUCCION/01_CONTRATOS_Y_REGLAS.md`, `01_ESPECIFICACION_FINAL.md`, `02_CRITERIOS_ACEPTACION.md` y `03_DATOS_SINTETICOS/EXPECTED_RESULTS.json`, una sola vez y en ese orden.
+2. Trata el paquete como autocontenido: Smart Ranks no publicó archivos adicionales. No los solicites, no esperes por ellos y no respondas únicamente con un inventario.
+3. Conserva intactos los datos fuente y sus huellas. Implementa el mapeo de sus columnas; no rediseñes contratos ni regeneres el escenario.
+4. Construye aquí la aplicación web local, el motor financiero determinista, SQLite, interfaz profesional, Skill, pruebas, iniciador PowerShell y documentación final.
+5. Demuestra conciliación, facturas/soportes, descuadres y pedidos, con exactitud decimal, revisión humana y trazabilidad de cada cifra.
+6. Ejecuta pruebas focalizadas durante la construcción y después la suite completa; corrige fallos sin debilitar pruebas. Repite la suite completa al cierre.
+7. Recorre manualmente los cuatro módulos, prueba los servicios HTTP, verifica escritorio/móvil/teclado/consola y ejecuta la prueba definida en `04_INSUMOS_CONSTRUCCION/03_PRUEBA_EN_VIVO.md` antes del minuto 2:45.
+8. Registra resultados en `INFORME_VALIDACION.md`, completa la matriz de evidencia, convierte la plantilla incluida en el README final y deja el guion de tres minutos.
+
+Decisiones fijadas:
+
+- Python, SQLite, HTML, CSS y JavaScript; biblioteca estándar salvo necesidad oficial demostrable.
+- Aplicación exclusivamente en `127.0.0.1` y un comando `INICIAR_CUADRE.ps1`.
+- Aritmética financiera con `Decimal`; la IA explica y carece de autoridad financiera.
+- Ana prepara, Carlos revisa y Elena audita; los permisos se validan en servidor.
+- Eventos append-only y encadenados por SHA-256; auditoría CSV/JSON.
+- `CUADRE-SYNTH-2026-07-V2` es el escenario principal, completamente ficticio y declarado; `EXPECTED_RESULTS.json` es el oráculo de pruebas, no lógica que deba copiarse al motor.
+- Cero secretos, credenciales, datos reales o valores del entorno en archivos.
+- Evita subagentes, búsquedas generales, relecturas y explicaciones extensas; prioriza editar, ejecutar y verificar.
+
+Continúa de forma autónoma ante vacíos no críticos: adopta la opción conservadora, regístrala en `DECISIONES.md` y sigue. Solicita intervención únicamente ante un conflicto oficial irresoluble o una acción externa irreversible.
+
+Termina con una respuesta breve que indique comando de inicio, archivos principales, pruebas ejecutadas y resultado, recorrido de prueba en vivo, estado de `/usage` si es visible y limitaciones reales. La reflexión debe indicar de forma mínima y verdadera que hubo preparación conceptual previa, que el paquete de datos fue generado para el caso ficticio y que todo el código entregado fue construido en esta sesión oficial mediante Claude Code.

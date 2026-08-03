@@ -1,0 +1,12 @@
+support_id,file_name,document_type,related_invoice_id,declared_size_bytes,sha256
+SUP-001,sup-001_inv-001.txt,txt_demostrativo,INV-001,264,50242cd9f8c906d60b2c4c703578ae14b44e1a08fe4d348e86b03e2ead015062
+SUP-002,sup-002_inv-002.txt,txt_demostrativo,INV-002,264,8e4c01e7a4e74c9bf8d5350b9149f46bc1c1399da69fc304033a225f08b35adc
+SUP-003,sup-003_inv-003.txt,txt_demostrativo,INV-003,264,b513d7816ff67747c881e4dff44ac4fe373111a2ea8ad3fcce93fb70a4135400
+SUP-004,sup-004_inv-004.txt,txt_demostrativo,INV-004,264,bef5bd394ad41e7299fe063aa7f3d3e1765dfd49d1331c6c5f2b531471ebc665
+SUP-005,sup-005_inv-005.txt,txt_demostrativo,INV-005,264,6eaed38eeb298c442bf12a8d8d469c0bdff7f00500b7747960081629f8cc5aff
+SUP-006,sup-006_inv-006.txt,txt_demostrativo,INV-006,264,41a2d95307b5671deb3a663ec793cf3c4b06518d11ffe03d53d6ad5d9ec51e08
+SUP-008,sup-008_inv-008.txt,txt_demostrativo,INV-008,264,055ae2fb38d724ebdcc1b2c0f8104d7ff711365e920a4ca99d8788d321746db6
+SUP-009,sup-009_inv-009.txt,txt_demostrativo,INV-009,264,54f37b87e47dfac80dce37e24e4f6a976b13bbb357ccf04502cae3deac1bc8cc
+SUP-010,sup-010_inv-010.txt,txt_demostrativo,INV-010,264,1257fbdedeaab51adbeac920fd25650f101bdb0594fe2d3423d6df99a81608cd
+SUP-011,sup-011_inv-011.txt,txt_demostrativo,INV-011,264,ae4b78da7ed3c23b75680c59f3a3729bb00f46244dfc409f08d3f01eac1aa90a
+SUP-012,sup-012_inv-012.txt,txt_demostrativo,INV-012,264,8dab345431adb1a6cbc0c04a2c24de9e1f66c92f4a29de9f0eb2c2b8bff04c70

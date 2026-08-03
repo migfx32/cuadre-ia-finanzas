@@ -1,0 +1,127 @@
+{
+  "dataset_id": "CUADRE-SYNTH-2026-07-V2",
+  "classification": "SINTETICO_CREADO_PARA_DEMOSTRACION",
+  "reconciliation": {
+    "bank_rows": 120,
+    "ledger_rows": 120,
+    "bank_totals_by_currency": {
+      "COP": "22583640.00",
+      "USD": "854.85"
+    },
+    "ledger_totals_by_currency": {
+      "COP": "22583640.00",
+      "USD": "854.85"
+    },
+    "designed_cases": {
+      "exact_1_to_1_pairs": 85,
+      "suggested_1_to_1_pairs": 12,
+      "one_to_many_groups": 5,
+      "many_to_one_groups": 4,
+      "many_to_many_groups": 2,
+      "ambiguous_bank_rows": 2,
+      "ambiguous_ledger_rows": 2,
+      "unmatched_bank_rows": 4,
+      "unmatched_ledger_rows": 3
+    },
+    "invariants": [
+      "Cada fila termina clasificada exactamente una vez.",
+      "Ninguna fila puede pertenecer a dos grupos activos.",
+      "Los totales se calculan por moneda con Decimal.",
+      "La igualdad de totales no autoriza el cierre si existen excepciones abiertas."
+    ]
+  },
+  "invoices": {
+    "total_rows": 12,
+    "expected_primary_state": {
+      "INV-001": "completo",
+      "INV-002": "recepcion_parcial",
+      "INV-003": "cantidad_inconsistente",
+      "INV-004": "precio_inconsistente",
+      "INV-005": "sin_recepcion",
+      "INV-006": "completo",
+      "INV-007": "sin_soporte",
+      "INV-008": "completo",
+      "INV-009": "sin_pedido",
+      "INV-010": "completo",
+      "INV-011": "pendiente_revision",
+      "INV-012": "duplicado"
+    },
+    "dian_note": "Todos los campos DIAN son demostrativos; no se calcula CUFE ni se valida UBL."
+  },
+  "replenishment": {
+    "SKU-001": {
+      "status": "sugerir",
+      "average_daily_demand": 5,
+      "in_transit": 0,
+      "inventory_position": 35,
+      "reorder_point": 55,
+      "target_inventory": 90,
+      "suggestion": 60,
+      "estimated_cost": "300000.00"
+    },
+    "SKU-002": {
+      "status": "sin_necesidad",
+      "average_daily_demand": 2,
+      "in_transit": 40,
+      "inventory_position": 48,
+      "reorder_point": 24,
+      "target_inventory": 38,
+      "suggestion": 0,
+      "estimated_cost": "0.00"
+    },
+    "SKU-003": {
+      "status": "sugerir",
+      "average_daily_demand": 4,
+      "in_transit": 0,
+      "inventory_position": 42,
+      "reorder_point": 39,
+      "target_inventory": 67,
+      "suggestion": 40,
+      "estimated_cost": "320000.00"
+    },
+    "SKU-004": {
+      "status": "sugerir",
+      "average_daily_demand": 1,
+      "in_transit": 0,
+      "inventory_position": 5,
+      "reorder_point": 15,
+      "target_inventory": 22,
+      "suggestion": 20,
+      "estimated_cost": "500000.00"
+    },
+    "SKU-005": {
+      "status": "sin_necesidad",
+      "average_daily_demand": 3,
+      "in_transit": 50,
+      "inventory_position": 68,
+      "reorder_point": 25,
+      "target_inventory": 46,
+      "suggestion": 0,
+      "estimated_cost": "0.00"
+    },
+    "SKU-006": {
+      "status": "sin_necesidad",
+      "average_daily_demand": 2,
+      "in_transit": 80,
+      "inventory_position": 86,
+      "reorder_point": 26,
+      "target_inventory": 40,
+      "suggestion": 0,
+      "estimated_cost": "0.00"
+    },
+    "SKU-007": {
+      "status": "sin_necesidad",
+      "average_daily_demand": 2,
+      "in_transit": 0,
+      "inventory_position": 75,
+      "reorder_point": 24,
+      "target_inventory": 38,
+      "suggestion": 0,
+      "estimated_cost": "0.00"
+    },
+    "SKU-008": {
+      "status": "sin_politica",
+      "suggestion": null
+    }
+  }
+}
