@@ -13,7 +13,7 @@ fallos, ~28 s**, salida `EXITCODE=0`, sin advertencias.
 El contrato tiene 47 casillas; se presentan en 48 filas porque la última casilla
 reúne dos puntos distintos (registro del proceso y reflexión) y cada uno se
 evalúa por separado. Resumen de esas 48 filas:
-**46 CUMPLIDO · 1 PARCIAL · 1 NO APLICA**.
+**47 CUMPLIDO · 1 PARCIAL · 1 NO APLICA**.
 
 Las tablas incluyen además **tres filas extra**, marcadas con ⊕, que no son
 casillas del contrato: recogen verificaciones añadidas tras la auditoría
@@ -94,6 +94,7 @@ entran en el resumen anterior.
 | README desde la plantilla, sin corchetes ni secciones vacías, con pasos reproducibles | CUMPLIDO | `README.md`, construido sobre `04_INSUMOS_CONSTRUCCION/04_README_ENTREGA_PLANTILLA.md` |
 | `CLAUDE.md` y Skill válidos | CUMPLIDO | `CLAUDE.md` presente; `.claude/skills/cuadre-financiero/SKILL.md` con `name` y `description` en el frontmatter |
 | Matriz completa | CUMPLIDO | `MATRIZ_EVIDENCIA.md`: 20 requisitos más los criterios de aceptación |
+| Declaración escrita de autoría y aceptación de términos | CUMPLIDO | `DECLARACION_AUTORIA_Y_TERMINOS.md`: nombre, correo registrado, competencia, procedencia, enlaces de entrega, aceptación expresa, fecha y firma declarativa |
 | Informe clasifica `CUMPLIDO`, `PARCIAL` y `NO APLICA` sin exageraciones | CUMPLIDO | este archivo: 1 PARCIAL y 1 NO APLICA declarados, no maquillados |
 | Guion demuestra centro, conciliación, revisión, factura, pedido, trazabilidad y cierre en ≤3 min | CUMPLIDO | `GUION_DEMO_3_MIN.md`, siete tramos cronometrados que suman 3:00 |
 | La prueba en vivo ocurre antes de 2:45 y usa un dato nuevo | CUMPLIDO | Tramo 1:40–2:20 con `live_bank.csv`/`live_ledger.csv`; `LIVE-B-001`/`LIVE-L-001` (referencia `LIVE-001`, `438500.00` COP) no existen en el escenario base. Verificado por `test_trazabilidad_vivo.PruebaImportacionEnVivo` (8) |

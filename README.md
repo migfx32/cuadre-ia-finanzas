@@ -355,6 +355,10 @@ verificado durante la sesión oficial registrada mediante Claude Code. Los datos
 sintéticos fueron preparados para el caso demostrativo y están identificados como
 ficticios.
 
+La declaración firmada de autoría y aceptación de los términos de la entrega se
+encuentra en
+[`DECLARACION_AUTORIA_Y_TERMINOS.md`](DECLARACION_AUTORIA_Y_TERMINOS.md).
+
 ## Fuentes
 
 - **Smart Ranks** — introducción autenticada del reto Cuadre: alcance literal de
